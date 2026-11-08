@@ -2,7 +2,8 @@
   "type": "apotheosis:attribute",
   "attribute": "neoforge:swim_speed",
   "categories": [
-    "apotheosis:boots"
+    "apotheosis:boots",
+    "kindling:back"
   ],
   "definition": {
     "affix_type": "stat",

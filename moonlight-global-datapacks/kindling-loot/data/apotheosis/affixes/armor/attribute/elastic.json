@@ -2,7 +2,8 @@
   "type": "apotheosis:attribute",
   "attribute": "minecraft:generic.step_height",
   "categories": [
-    "apotheosis:boots"
+    "apotheosis:boots",
+    "kindling:back"
   ],
   "definition": {
     "affix_type": "stat",

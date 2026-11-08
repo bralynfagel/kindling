@@ -554,7 +554,7 @@ hash = "754feb4474a3f4d9fe6bd08f38c248fd5a796ed51f38d7d5704680250f3a34ca"
 
 [[files]]
 file = "config/bettercombat/server.json5"
-hash = "3f50d34e55861d3ca4d9557bf21c154d297abe01f37d11c6a84d70a2255b5e83"
+hash = "f338b799aba6ee9feae264716b07566e033645678740dd15821bbb78a3755f2b"
 
 [[files]]
 file = "config/bettercombat/weapon_trails.json"
@@ -4276,7 +4276,7 @@ hash = "0edce8626cf9948121d52ab1b7fb3e5376b893989907558d9af61b9aba1d6807"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/attribute/aquatic.json"
-hash = "ab2c3f9b5337378c5743068abca21d2b5968d527e741990a59c1785d8e138ee3"
+hash = "20182675c29f0c1c82a0abf77ce4745d420e09b9d74695d02de352e87e7099c6"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/attribute/blessed.json"
@@ -4284,7 +4284,7 @@ hash = "c60c9ad373ae15cf1d50c0b48e0196f0b4b7453514937195605e70960195abc1"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/attribute/elastic.json"
-hash = "7c46f858e1f058d3b034618798ad7b19881854bf222c1f1210b92b292edd8348"
+hash = "afdb3ee64f2d1395c69b03fd7b0298953b56749c5735ab2167e55acf208e0f69"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/attribute/fireproof.json"
@@ -4292,11 +4292,11 @@ hash = "b7a0ccb9dafc8d7770b3c902f1bf1f5af2e56798ab8f38db3c495643e77f6813"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/attribute/fortunate.json"
-hash = "97827b0e6c9d122f75562d653265fd3f861089a8ca17a9490c6975bdb9980766"
+hash = "1e5a933aa6497f6851a4fff146a1bc8857158ce413946b85a04e39b4ab100006"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/attribute/gravitational.json"
-hash = "d60c9ee8c70a792262dcb32b06c5efd266d9127532a47bb4122328ca6adb0965"
+hash = "52a6cbf06d481d24b3e12e412d2164d03d6f32791d872f427be0c3ee74349d68"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/attribute/ironforged.json"
@@ -4304,7 +4304,7 @@ hash = "b3208eed1b5276737176a7a4f6741b33d77597433c9d1dc95101b19517d2626f"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/attribute/oxygenated.json"
-hash = "c6547a39d546b128a2a799fac44d66f9e40026222a04f7edd7bc149f9650104a"
+hash = "40f33bb32580f7961e8025bf8c3d35472f68348c15643d0107f2d2cd78166624"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/attribute/spiritual.json"
@@ -4328,11 +4328,11 @@ hash = "2c594282aa175921785cc3f7dd53357e55ba388c2010ec92a1ec86f056af7c28"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/attribute/windswept.json"
-hash = "be07b0369af76c29cc5ebb1b5beda14b9c70c921757a66c215ea6a8058e238dc"
+hash = "1a1a7d18a280b669fa258273f20722f0e4e0a722803592e4f2f1fde393bc0823"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/attribute/winged.json"
-hash = "7366f4021590b49d96772f414bd464cbb916a188537012a4eaa2d2cc97b70127"
+hash = "007fad037eea87d3f20f8c750bbfd79d0b9b96a572a54b06dc91da417d110d6c"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/armor/dmg_reduction/blast_forged.json"

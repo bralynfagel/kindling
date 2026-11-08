@@ -2,7 +2,8 @@
   "type": "apotheosis:attribute",
   "attribute": "minecraft:generic.oxygen_bonus",
   "categories": [
-    "apotheosis:helmet"
+    "apotheosis:helmet",
+    "kindling:back"
   ],
   "definition": {
     "affix_type": "stat",

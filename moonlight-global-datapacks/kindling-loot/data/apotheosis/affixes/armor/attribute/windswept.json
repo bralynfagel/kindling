@@ -3,7 +3,8 @@
   "attribute": "minecraft:generic.movement_speed",
   "categories": [
     "apotheosis:leggings",
-    "apotheosis:boots"
+    "apotheosis:boots",
+    "kindling:back"
   ],
   "definition": {
     "affix_type": "stat",

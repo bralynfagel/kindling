@@ -5,7 +5,8 @@
     "apotheosis:helmet",
     "apotheosis:chestplate",
     "apotheosis:leggings",
-    "apotheosis:boots"
+    "apotheosis:boots",
+    "kindling:back"
   ],
   "definition": {
     "affix_type": "stat",

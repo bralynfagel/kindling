@@ -2,7 +2,8 @@
   "type": "apotheosis:attribute",
   "attribute": "apothic_attributes:elytra_flight",
   "categories": [
-    "apotheosis:chestplate"
+    "apotheosis:chestplate",
+    "kindling:back"
   ],
   "definition": {
     "affix_type": "stat",
