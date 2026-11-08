@@ -83,10 +83,20 @@
 	   - `player_relation_to_other`
 	   (The first relation to be found for the target will be applied.)
 	*/
+	// Kindling (2026-11-08): a wide swing only hurts monsters; villagers, NPCs, animals and neutral mobs need a direct hit.
 	"player_relations": {
 		"minecraft:player": "NEUTRAL",
 		"minecraft:villager": "NEUTRAL",
+		"mca:male_villager": "NEUTRAL",
+		"mca:female_villager": "NEUTRAL",
+		"minecraft:wandering_trader": "NEUTRAL",
 		"minecraft:iron_golem": "NEUTRAL",
+		"minecraft:snow_golem": "NEUTRAL",
+		"minecraft:enderman": "NEUTRAL",
+		"minecraft:piglin": "NEUTRAL",
+		"minecraft:zombified_piglin": "NEUTRAL",
+		"mowziesmobs:umvuthana_follower_player": "NEUTRAL",
+		"mowziesmobs:umvuthana_crane_player": "NEUTRAL",
 		"guardvillagers:guard": "NEUTRAL"
 	},
 	"player_relation_tags": {
@@ -97,7 +107,7 @@
 	// Relation to teammates (entities in the same team), changing this to `FRIENDLY` will automatically disable friendly fire for all teams
 	"player_relation_to_teammates": "NEUTRAL",
 	// Relation to unspecified entities those are instance of PassiveEntity(Yarn)
-	"player_relation_to_passives": "HOSTILE",
+	"player_relation_to_passives": "NEUTRAL",
 	// Relation to unspecified entities those are instance of HostileEntity(Yarn)
 	"player_relation_to_hostiles": "HOSTILE",
 	// Fallback relation
