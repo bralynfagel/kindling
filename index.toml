@@ -3479,6 +3479,11 @@ hash = "d4b15ac759d983020f0f23d1aceaca95db6e29840cf48afe88f2bd441348d2e2"
 metafile = true
 
 [[files]]
+file = "mods/enhanced-celestials-2-shader-support.pw.toml"
+hash = "af861242f121335994ae2d57783608466e2b31d581268a8c808a5db7c7b1dc36"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "958a8c549295129bb924afef783b4c41c99f922ff30c4dc90ed29c86d26665f8"
 metafile = true

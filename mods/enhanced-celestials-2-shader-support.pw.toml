@@ -1,0 +1,18 @@
+filename = 'Enhanced-Celestials-2-Shaders-NeoForge-1.21.1-2.0.0.3.jar'
+name = 'Enhanced Celestials 2: Shader Support'
+side = 'client'
+
+[download]
+hash = '1624d1472e98ca2d115217bb0a76ff0de61b82f1f0dc8f1bdd3036f7c5eda70a54b7e7ed2f502ddc0d2d85800b0e73228afb0752ec4b49c4848d145e96d442c6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/6cEnKtmZ/versions/4uOjogNm/Enhanced-Celestials-2-Shaders-NeoForge-1.21.1-2.0.0.3.jar'
+
+[update.modrinth]
+mod-id = '6cEnKtmZ'
+version = '4uOjogNm'
+
+[option]
+optional = true
+default = false
+description = 'Enhanced Celestials shader support: blood moons and other lunar events tint the sky with shaders (Iris) on. Only for shader users.'
