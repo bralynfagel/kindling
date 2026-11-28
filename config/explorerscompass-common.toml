@@ -10,11 +10,8 @@
 	#The maximum radius that will be searched for a structure. Raising this value will increase search accuracy but will potentially make the process more resource intensive.
 	# Default: 10000
 	# Range: 0 ~ 1000000
-	# Kindling: 5000 keeps a search from loading far-off chunks on the server thread (the pregen is +-4200).
 	maxRadius = 5000
 	#A list of structures that the compass will not display in the GUI and will not be able to search for. Wildcard character * can be used to match any number of characters, and ? can be used to match one character. Ex: ["minecraft:buried_treasure", "minecraft:end*", "minecraft:*village*"]
-	# Kindling: noise that isn't worth a trip (treasure maps find buried treasure; YUNG's mineshafts replace vanilla's).
-	# Strongholds: a search froze the server 8 s and found none (staging, 28 Nov); hidden until the 0.9.0 structure review.
 	structureBlacklist = ["minecraft:buried_treasure", "minecraft:nether_fossil", "minecraft:mineshaft*", "*stronghold*"]
 	#The default number of XP levels consumed when searching for a structure. Individual structures can be configured via xpLevelOverrides.
 	# Default: 0
