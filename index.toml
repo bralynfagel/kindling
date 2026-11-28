@@ -907,7 +907,7 @@ hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
 
 [[files]]
 file = "config/explorerscompass-common.toml"
-hash = "cc9c073abb29723e9f4c31b989149d00308bf0f6394576d1452ec2527e38985a"
+hash = "a9859cc67e4212f0f6b2570620f8d32d596ff6a87fe79a0cdec944023e537ee6"
 
 [[files]]
 file = "config/fastbench.cfg"
