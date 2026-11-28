@@ -3674,7 +3674,7 @@ metafile = true
 
 [[files]]
 file = "mods/kindling.pw.toml"
-hash = "7ddce172847fec3cca9b29fb208a572773522128e6f6e0c807312ebd839f9825"
+hash = "d9d151cd7f3627581058b74e280425820ace2cba7c73c805cda7135ad3ca0b67"
 metafile = true
 
 [[files]]
