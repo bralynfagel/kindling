@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://github.com/bralynfagel/kindling/releases/download/mod-0.8.1/kindling-0.1.0.jar"
 hash-format = "sha256"
-hash = "605cef0a23c1fe305a1c45659d749d6bb134dfc64410ff206d90e91921fc40c2"
+hash = "5e865d3e3143156d3b0cccbc37f69f3188423d6b1c953f76183eae3c3ef48a05"

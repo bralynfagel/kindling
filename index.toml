@@ -907,7 +907,7 @@ hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
 
 [[files]]
 file = "config/explorerscompass-common.toml"
-hash = "a9859cc67e4212f0f6b2570620f8d32d596ff6a87fe79a0cdec944023e537ee6"
+hash = "5c5693840c06e8333f7b8ce6259d3c834ac4276e2b9035b83f95d5011968a7b0"
 
 [[files]]
 file = "config/fastbench.cfg"
@@ -3674,7 +3674,7 @@ metafile = true
 
 [[files]]
 file = "mods/kindling.pw.toml"
-hash = "d9d151cd7f3627581058b74e280425820ace2cba7c73c805cda7135ad3ca0b67"
+hash = "0d7bb52536f4d755e4a1c1250c718cf395bfb1672625742cf5f97eba3db4e290"
 metafile = true
 
 [[files]]
