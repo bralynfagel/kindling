@@ -906,6 +906,10 @@ file = "config/entityculling.json"
 hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
 
 [[files]]
+file = "config/explorerscompass-common.toml"
+hash = "cc9c073abb29723e9f4c31b989149d00308bf0f6394576d1452ec2527e38985a"
+
+[[files]]
 file = "config/fastbench.cfg"
 hash = "090d721856903b3325c8e3a572c09ad66987039efd9221d4c6c8d2f19c8f200e"
 
@@ -3491,6 +3495,11 @@ metafile = true
 [[files]]
 file = "mods/epherolib.pw.toml"
 hash = "a3f71daa0b7643267cdf9fdf47b2b76fdb00edccb23b8560e521677f871b08ca"
+metafile = true
+
+[[files]]
+file = "mods/explorers-compass.pw.toml"
+hash = "f0185f3de48a51a8635acae6afc039db83f196a25ee8d5fd47f4f246480fec1c"
 metafile = true
 
 [[files]]
