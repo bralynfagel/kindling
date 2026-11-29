@@ -293,4 +293,27 @@
 		"The last step. Nothing ranks above it."
 		"Clear Netherite III dungeons for your tokens once the Netherite gate is done."
 	]
+	chapter.2B7D4E91A6C3F501.title: "The Guild"
+	quest.2B7D4E91A6C3F502.title: "Quest Board"
+	quest.2B7D4E91A6C3F502.quest_subtitle: "Craft a Quest Board"
+	quest.2B7D4E91A6C3F502.quest_desc: [
+		"A villager with no job who reaches a Quest Board becomes a &6Guild Clerk&r."
+		"They buy monster drops for coins; the Quests button above the trades opens this page."
+		"Stand the board where villagers walk: a plaza, a hall, your own village."
+	]
+	quest.2B7D4E91A6C3F503.title: "Open for Business"
+	quest.2B7D4E91A6C3F503.quest_subtitle: "Craft a Goods Case"
+	quest.2B7D4E91A6C3F503.quest_desc: [
+		"A Goods Case hires a &6Shopkeeper&r: firework rockets and torches from the first day, more goods as you trade."
+	]
+	quest.2B7D4E91A6C3F504.title: "Timber Yard"
+	quest.2B7D4E91A6C3F504.quest_subtitle: "Craft a Furniture Table"
+	quest.2B7D4E91A6C3F504.quest_desc: [
+		"A Furniture Table also hires a &6Carpenter&r, who sells logs by the stack."
+	]
+	quest.2B7D4E91A6C3F505.title: "Builder's Yard"
+	quest.2B7D4E91A6C3F505.quest_subtitle: "Craft a Builder's Table"
+	quest.2B7D4E91A6C3F505.quest_desc: [
+		"A Builder's Table also hires a &6Builder's Supply&r: bricks, stone and concrete by the stack."
+	]
 }

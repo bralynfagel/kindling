@@ -1,0 +1,8 @@
+{
+  "type": "apotheosis:reforging",
+  "rarity": "kindling:divine",
+  "material_cost": 3,
+  "sigil_cost": 8,
+  "level_cost": 75,
+  "tables": "apotheosis:reforging_table"
+}

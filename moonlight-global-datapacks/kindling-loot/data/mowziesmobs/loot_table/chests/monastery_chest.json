@@ -196,11 +196,8 @@
           "name": "mowziesmobs:sculptor_staff",
           "functions": [
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:common",
-                "apotheosis:uncommon"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "copper"
             }
           ]
         },
@@ -210,11 +207,8 @@
           "name": "mowziesmobs:geomancer_beads",
           "functions": [
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:common",
-                "apotheosis:uncommon"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "copper"
             }
           ]
         },
@@ -224,11 +218,8 @@
           "name": "mowziesmobs:geomancer_robe",
           "functions": [
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:common",
-                "apotheosis:uncommon"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "copper"
             }
           ]
         },
@@ -238,11 +229,8 @@
           "name": "mowziesmobs:geomancer_belt",
           "functions": [
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:common",
-                "apotheosis:uncommon"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "copper"
             }
           ]
         },
@@ -252,11 +240,8 @@
           "name": "mowziesmobs:geomancer_sandals",
           "functions": [
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:common",
-                "apotheosis:uncommon"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "copper"
             }
           ]
         }

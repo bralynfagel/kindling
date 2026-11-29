@@ -8,7 +8,7 @@
 	#Forced viewpoint change when hit by a grab attack
 	"setFirstPerson(on/off)" = true
 	#custombossbar(on/off)
-	"custombossbar(on/off)" = true
+	"custombossbar(on/off)" = false
 	#custombossbar(on/off)
 	"BossMusic(on/off)" = true
 	#BossMusicVolume

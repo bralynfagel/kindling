@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "PIP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "apotheosis:godforged_pearl"
+    },
+    "I": {
+      "item": "cataclysm:ignitium_ingot"
+    }
+  },
+  "result": {
+    "id": "kindling:divine_ember",
+    "count": 1
+  }
+}

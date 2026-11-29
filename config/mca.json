@@ -266,7 +266,12 @@
     "minecraft:pillager_outpost",
     "minecraft:ancient_city"
   ],
-  "professionConversionsMap": {},
+  "professionConversionsMap": {
+    "kindling:shopkeeper": "mca:baker",
+    "kindling:guild_clerk": "minecraft:librarian",
+    "kindling:carpenter": "minecraft:toolsmith",
+    "kindling:builders_supply": "minecraft:mason"
+  },
   "shaderLocationsMap": {
     "sirben": "mca:shaders/post/sirben.json",
     "color_blind": "mca:shaders/post/color_blind.json"

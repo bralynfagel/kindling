@@ -14,11 +14,8 @@
           "weight": 8,
           "functions": [
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:epic",
-                "apotheosis:mythic"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "diamond"
             }
           ]
         },

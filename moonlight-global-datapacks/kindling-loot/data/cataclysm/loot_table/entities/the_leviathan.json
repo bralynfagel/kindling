@@ -9,10 +9,8 @@
           "name": "cataclysm:tidal_claws",
           "functions": [
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:mythic"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "netherite"
             }
           ]
         }

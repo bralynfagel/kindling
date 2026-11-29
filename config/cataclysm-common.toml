@@ -422,11 +422,11 @@
 			#Damage Cap
 			# Default: 22.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 22.0
+			damage_cap = 40.0
 			#Dps Cap
 			# Default: 13.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 13.0
+			dps_cap = 40.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -440,7 +440,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 25.0
+			nature_heal = 5.0
 
 		[mobs.ender_guardian.respawner_config]
 			#Respawner
@@ -488,7 +488,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 25.0
+			nature_heal = 5.0
 
 		[mobs.ender_golem.ignore_mobgriefing_config]
 			#Ignore MobGriefing
@@ -540,11 +540,11 @@
 			#Damage Cap
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 25.0
+			damage_cap = 40.0
 			#Dps Cap
 			# Default: 20.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 20.0
+			dps_cap = 40.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -558,7 +558,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 25.0
+			nature_heal = 5.0
 
 		[mobs.netherite_monstrosity.respawner_config]
 			#Respawner
@@ -582,7 +582,7 @@
 		#Ignis's Life steal Multiplier
 		# Default: 1.0
 		# Range: 0.0 ~ 1000000.0
-		healing_multiplier = 1.0
+		healing_multiplier = 0.3
 		#Enable separate music per boss phase
 		separate_phase_music = true
 
@@ -600,11 +600,11 @@
 			#Damage Cap
 			# Default: 20.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 20.0
+			damage_cap = 40.0
 			#Dps Cap
 			# Default: 14.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 14.0
+			dps_cap = 40.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -618,7 +618,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 25.0
+			nature_heal = 5.0
 
 		[mobs.ignis.ignore_mobgriefing_config]
 			#Ignore MobGriefing
@@ -688,11 +688,11 @@
 			#Damage Cap
 			# Default: 22.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 22.0
+			damage_cap = 40.0
 			#Dps Cap
 			# Default: 14.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 14.0
+			dps_cap = 40.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -706,7 +706,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 25.0
+			nature_heal = 5.0
 
 		[mobs.harbinger.respawner_config]
 			#Respawner
@@ -820,11 +820,11 @@
 			#Damage Cap
 			# Default: 20.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 20.0
+			damage_cap = 40.0
 			#Dps Cap
 			# Default: 15.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 15.0
+			dps_cap = 40.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -838,7 +838,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 25.0
+			nature_heal = 5.0
 
 		[mobs.baby_leviathan.combat_config]
 			#Scale mob health by this value
@@ -886,11 +886,11 @@
 			#Damage Cap
 			# Default: 21.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 21.0
+			damage_cap = 40.0
 			#Dps Cap
 			# Default: 14.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 14.0
+			dps_cap = 40.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -904,7 +904,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 25.0
+			nature_heal = 5.0
 
 		[mobs.ancient_remnant.respawner_config]
 			#Respawner
@@ -1008,11 +1008,11 @@
 			#Damage Cap
 			# Default: 20.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 20.0
+			damage_cap = 40.0
 			#Dps Cap
 			# Default: 13.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 13.0
+			dps_cap = 40.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -1026,7 +1026,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 25.0
+			nature_heal = 5.0
 
 		[mobs.maledictus.ignore_mobgriefing_config]
 			#Ignore MobGriefing
@@ -1052,7 +1052,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 25.0
+			nature_heal = 5.0
 
 	[mobs.scylla]
 		#Spear Damage
@@ -1104,11 +1104,11 @@
 			#Damage Cap
 			# Default: 21.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 21.0
+			damage_cap = 40.0
 			#Dps Cap
 			# Default: 13.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 13.0
+			dps_cap = 40.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -1126,7 +1126,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 25.0
+			nature_heal = 5.0
 
 		[mobs.scylla.ignore_mobgriefing_config]
 			#Ignore MobGriefing
@@ -1146,11 +1146,11 @@
 			#Damage Cap
 			# Default: 21.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 21.0
+			damage_cap = 40.0
 			#Dps Cap
 			# Default: 12.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 12.0
+			dps_cap = 40.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -1168,7 +1168,7 @@
 			#Nature Heal
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			nature_heal = 25.0
+			nature_heal = 5.0
 
 	[blocks.cursed_tombstone]
 		#Cursed Tombstone Cooldown

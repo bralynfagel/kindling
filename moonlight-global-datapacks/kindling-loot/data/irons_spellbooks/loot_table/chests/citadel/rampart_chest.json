@@ -48,11 +48,8 @@
               "add": false
             },
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:rare",
-                "apotheosis:epic"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "gold"
             }
           ],
           "conditions": [

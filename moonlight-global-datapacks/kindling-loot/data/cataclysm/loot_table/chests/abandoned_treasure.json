@@ -10,11 +10,8 @@
           "weight": 4,
           "functions": [
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:uncommon",
-                "apotheosis:rare"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "iron"
             }
           ]
         },
@@ -229,11 +226,8 @@
               "options": "#minecraft:on_random_loot"
             },
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:uncommon",
-                "apotheosis:rare"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "iron"
             }
           ],
           "name": "cataclysm:black_steel_sword",
@@ -252,11 +246,8 @@
               "options": "#minecraft:on_random_loot"
             },
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:uncommon",
-                "apotheosis:rare"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "iron"
             }
           ],
           "name": "cataclysm:black_steel_axe",
@@ -275,11 +266,8 @@
               "options": "#minecraft:on_random_loot"
             },
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:uncommon",
-                "apotheosis:rare"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "iron"
             }
           ],
           "name": "cataclysm:black_steel_shovel",

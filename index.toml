@@ -666,12 +666,12 @@ hash = "596a9276f68bd49ad010420cbcad2c84d093553478fd1f91c3d66579f2416776"
 
 [[files]]
 file = "config/cataclysm-client.toml"
-hash = "a83db10f4450e21761559465b75388c115d3f0d899b368e1124f380d49b737a8"
+hash = "25bfdad0379f108517aa8578fe67f6e559b8fff72ba583167a0fdc048bbcb83d"
 preserve = true
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "761152585624ffb530d406acb0d45851bd7202016c7a0c16ae0fe1d72259c552"
+hash = "a639d6dbc3401385814fc43073a769ba809e95015fb7f28ceb660e60de396d15"
 
 [[files]]
 file = "config/charginggadgets-server.toml"
@@ -907,7 +907,7 @@ hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
 
 [[files]]
 file = "config/explorerscompass-common.toml"
-hash = "5c5693840c06e8333f7b8ce6259d3c834ac4276e2b9035b83f95d5011968a7b0"
+hash = "c159455ffa46d9dcb5f1991751a2242cbb55cdb230b3d94e09205f80657db7e5"
 
 [[files]]
 file = "config/fastbench.cfg"
@@ -970,6 +970,10 @@ file = "config/ftbquests/quests/chapters/delver.snbt"
 hash = "5db5ff5b20eee5ca177968ca630d564d580e7ce598e4a23081e58d00fc0f8654"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/guild.snbt"
+hash = "4fcda77deab5bebaee063efced768f7b947e3715c80eab5ce4ade22c6d010043"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/market.snbt"
 hash = "bdc933c74b89da248e253f10866c697919406434708f1dbb9900be372d609051"
 
@@ -987,7 +991,7 @@ hash = "da666dc5db2933f1462490c31c9d122a6f5fb6e64438292bf785a3011d271f34"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d13ead81e18110e5c28a9368b77aec9ae5de7c4994afed595575e70dc63aff24"
+hash = "b91c7f63e5b9d7d2f182b6394022ff5dd3b5333ed69e05cb622113a258371967"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1114,7 +1118,7 @@ preserve = true
 
 [[files]]
 file = "config/lightmanscurrency-common.txt"
-hash = "f2538bdec3a188ebe9380123fdc9d67e3823f8fdcc61790524ca75f7aa8b652b"
+hash = "84e2c69274ad1c814286872c389c1355f75f4ba43ade855978009406404a1504"
 
 [[files]]
 file = "config/lightmanscurrency-server.txt"
@@ -1175,7 +1179,7 @@ hash = "c31852ce0f2efb1a3fbc53e678e07a27e06c885b424173c339e8b44e45ca48d4"
 
 [[files]]
 file = "config/mca.json"
-hash = "9fa39b891e13bcdbbba881881ad8f8c653479c09f06b1f3e91e48c7ddaafff35"
+hash = "e9882de4c501381691a849e406d08ea9bf4db26c0ca69aa21126a02d39ecc06f"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -3059,7 +3063,7 @@ hash = "10fad560389f96ec7cb04966a0948b7fe5ba126559194fc81d7e53b8fd73c7ad"
 
 [[files]]
 file = "config/vanilla_structures/toggle_structure_config.json5"
-hash = "a50b4ca77d21ae105e68560c1af694125ea06360374c82e87f4da54b7ecfa51d"
+hash = "dc374d7c469cb6293a26896b7af37c44dcada15bed8daeb40d7e15e82ea8d4b8"
 
 [[files]]
 file = "config/visuality/config.toml"
@@ -4645,56 +4649,76 @@ file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/affixes/weapon/
 hash = "719383d90b9776d42f5330e27348493919cd0d8171eb297c1aabaedfa623a206"
 
 [[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/rarities/common.json"
+hash = "216f83162e9c76245b6af9ebe940964aab108ad6daf6127d399e27f9526c6310"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/rarities/epic.json"
+hash = "2cd98a55388cc52f335b76c9664674e4b05d36bd5f6eab0ea2bfa5ef535d49ed"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/rarities/mythic.json"
+hash = "6e6c50255a51c24f8d6c4de098391cba0e337e55929a25a8ed1bdba13c7f3cc6"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/rarities/rare.json"
+hash = "2ee42dac66a7404798f19c791e708c76d2c08908c90362b40232f7416c67fbdf"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/apotheosis/rarities/uncommon.json"
+hash = "30cb5efe7c63bca8b144d7d4078bed72576c03109e0aeb8dbddd533ddfdb4b47"
+
+[[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/c/tags/item/ingots/bronze.json"
 hash = "c003482fc74b17e07753d9a1c7642d63e1820bec1f613b897c97e4a427d549fe"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/cataclysm/loot_table/chests/abandoned.json"
-hash = "0c692f1e04b57714627a4ed5b31521f2d47c4929737cc006a9d5e410a350c61f"
+hash = "593fe5e94d15ca492bfccfbf3941925b556f006c562dc1d2a01e2efca20acfe3"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/cataclysm/loot_table/chests/abandoned_treasure.json"
-hash = "5ed29a6a8853fcace2df92ddd575e7df97f49c0d8a7c1858e0a29d36abd141ed"
+hash = "b87129bea3d8395cf56f6e6ef99903091ebb350366159fd6580df4865d1f0cb3"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/cataclysm/loot_table/chests/frosted_prison_treasure.json"
-hash = "7ffb07fd3842d14111e050e030f927458df2d01226e841a6defba247a2c6f29b"
+hash = "8b0dd1ac1b3cb034a6f27fe22cc59d4d4810bbef623b4b73cb78623c5c110af1"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/cataclysm/loot_table/entities/deepling_priest.json"
-hash = "2055469227530cb3971b484d15361f602df64352588b50a5406028e78a35cd75"
+hash = "564f1ca5157051bc981934b632450d18725784255255a103379aabfbfa0536fd"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/cataclysm/loot_table/entities/deepling_warlock.json"
-hash = "dc644ef3c7d1824ab288d6e868aec65f2006357db22e567036e7498889cd237e"
+hash = "7101f8dc7d057822354b5533f42f3e84a0a576dce0b445b475dd59a7a03c5ff5"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/cataclysm/loot_table/entities/ender_guardian.json"
-hash = "779e8c19af62abc5d805bf093db0a507196fc215a51acf80d378481ded39a5ca"
+hash = "49d9096a7ecb956f32d37787a5bc5077cca80803dc1ff754375ec68a4e21468a"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/cataclysm/loot_table/entities/netherite_monstrosity.json"
-hash = "24976a4d0448d401d36347c94666a0f77f0de8bd6d8944f5fb46f5efa5f9ec2e"
+hash = "108012db265b38d595a932a407bc5a4fc90b90326d5abaaa0235e746bc8f0755"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/cataclysm/loot_table/entities/the_leviathan.json"
-hash = "962fe8569ff0b85ac4ef2064ec1bb7d4e8a6eeac7721e23cf613c739356ea141"
+hash = "c6ec78f260b681dfbca248db6fd2ef3348984d80f851718d47d94c77fe0c98ac"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/irons_spellbooks/loot_table/chests/citadel/rampart_chest.json"
-hash = "58419df0119bdac21d8cc0fe400948946d3d2306d751639e2ef119edfe526be3"
+hash = "1035b37ce5ab1a686fbcb770db833daa8e0ed5aa8a7f7feb663116c7400ec281"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/irons_spellbooks/loot_table/chests/trial_chambers/additional_ominous_vault_loot.json"
-hash = "95933376ae47a0d6b861b6086b38a02ef08c0e6595000c0cfd7ff5d1897c6553"
+hash = "d21a7447b00155e58376d433158e94887bfc830bc32bf081e3be6fc8065be959"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/irons_spellbooks/loot_table/entities/dead_king.json"
-hash = "1cf38ddf2d265beb2913ae64b69d9ed454dcf5489f8eae85eb595dbe019d4f2a"
+hash = "2a4e8b9f87594480053d712d2ad1c71a234e85d9c83f7c4b8b4b1676dc0fed7a"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/irons_spellbooks/loot_table/entities/fire_boss.json"
-hash = "baef25a66649730420a6c3d87b2c46f635619f7e36210835d8ade18ee3a48fde"
+hash = "87f07036c8637adbf3452c3a9cd046f6fd6994d22db97118eb4c203d34160dbf"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/kindling/loot_modifiers/affix_loot_structures.json"
@@ -4706,15 +4730,23 @@ hash = "f9404c6c6180bedda8d69c8689f0affe9425fbc98e270417f27a6b78f6b6cbc8"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/kindling/rarities/divine.json"
-hash = "e38ddacd48b474cc15af009302139483b8c25a590ec7476250660dc6dee2e882"
+hash = "c6699e4f0985966f3a111ad477d8bf470ca973c639121d9053fccb46f3f23a9e"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/kindling/recipe/bronze_ingot.json"
 hash = "50b111fe57c6d4bd214629b8b3b3d1131232724aaffc14fe352d373b5160c3fa"
 
 [[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/kindling/recipe/divine_ember.json"
+hash = "ffa8c371730281a090b1bbf690bc39c7e4f02cc0f8beabc27edbf6cbe6512aa7"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/kindling/recipe/reforging/divine.json"
+hash = "e75346846afb359e96ec0d4bdb7b7044178bfffd35c31cd62dcbb0119a5cf9eb"
+
+[[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/kindling/recipe/salvaging/affix_item/divine.json"
-hash = "2fb903fa9fc65fa9e48f4aecf1cd68d569731cfe8809e186d05605e4c38bcada"
+hash = "382b5afded3b5592750ebc941f5fb98606b6535c4cc5d304418637393aa51437"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/kindling/recipe/salvaging/generated/ars_nouveau/arcanist_boots.json"
@@ -5194,47 +5226,47 @@ hash = "ee4b47c950e373ca22ec6597f5088d218bd4209ce8ded30fc4e37c25e41a6904"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/mowziesmobs/loot_table/chests/monastery_chest.json"
-hash = "63f31e29f2dd2b05cecf07e5afdbdee198171000558e854065a6a41e19bd6eab"
+hash = "ea80d45e5a795a7765476397389292ad8becb9e4e62304871d98b66af522d082"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/mowziesmobs/loot_table/chests/umvuthana_grove_chest.json"
-hash = "440f8dc53ff5682ba50a9bfb9c9dd9e60ee2720c3c03fed2927eafdab33ec1c5"
+hash = "307d2102bc8114003060160281ffd4deb550cde6f0cb2e9fc35718efbc934ed4"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/mowziesmobs/loot_table/entities/ferrous_wroughtnaut.json"
-hash = "cb70eecb1e90f273953433b5fd5432b57e39cea88429dbe39db93c9898f13e05"
+hash = "3a5974929654b37193df40a3f284c0aa40768b95da6fa50465a665206c707026"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/mowziesmobs/loot_table/entities/sculptor.json"
-hash = "00972ceda75d2a931c1471aedde7207f5c911549da21b967c64268c8ff24168b"
+hash = "0e3ae5394b9f96a307a0eed8123c439841a52d03470101647ea7f697bc8b2be5"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/mowziesmobs/loot_table/entities/umvuthana_bliss.json"
-hash = "21aeb776a21a6b577b95b6a29cf6fb5a60b795e14aa84dda988826fcf63917f0"
+hash = "2fbdfb23c6c107d40814c986ba0f7faf779cadfa0fbc17112f1a90fe2b2704bd"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/mowziesmobs/loot_table/entities/umvuthana_faith.json"
-hash = "c63f0b3b847b10b43d0a29229433d970812f2cb5e60cbcd2cc8e83c22d4d35bd"
+hash = "16637b01954af9d7c3e71a27da9919ac1cb6290bd85158218690e57b8b65b8db"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/mowziesmobs/loot_table/entities/umvuthana_fear.json"
-hash = "e42fcd196a409fc2d2c4c59f17cfb4f0a2f17d726415cc3b715c6d2077ef80d0"
+hash = "36a4ca08bbf1c87cc9cc55fbd37cc468081fc2ab697945124711e18f22068d38"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/mowziesmobs/loot_table/entities/umvuthana_fury.json"
-hash = "2c51feb5021c60f4d822b923b63e415620b8b5b8ff44b438ec459162852b83fa"
+hash = "e0e308067475f0871e7af6aa31490b1343cc46351bb1630cea0229ba0a765d90"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/mowziesmobs/loot_table/entities/umvuthana_misery.json"
-hash = "ec35f353fd4e8a556a5429c345f0f1a3fcae654e63e7c6701acc742b1eee570f"
+hash = "2f8c052e5d69e836064e6999cd200a65898a92da6926eba679e939f2139adc95"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/mowziesmobs/loot_table/entities/umvuthana_rage.json"
-hash = "a6ffae6aaab27340deebe150a34a195a1ad1c304319b0771b5ed6530ad922da9"
+hash = "7777f4c541fd51298b88ba05210987969b064142f71c42d73702f42699606bf8"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/mowziesmobs/loot_table/entities/umvuthi.json"
-hash = "678e82f2e74d0c47b7540d3d008dcdda08ad59c12a548cf2dc1e7367c62695ed"
+hash = "59a7f713089523720322a3f0dd69c9773cebad8eed690347ee4b58fccf2406ae"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/neoforge/loot_modifiers/global_loot_modifiers.json"

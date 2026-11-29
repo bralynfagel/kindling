@@ -1,8 +1,8 @@
 {
   "type": "apotheosis:rarity",
-  "color": "#FFE36E",
+  "color": "#FF5A2A",
   "invader_sound": "apotheosis:invader_mythic",
-  "material": "minecraft:nether_star",
+  "material": "kindling:divine_ember",
   "render_data": {
     "beam_height": 3.5,
     "beam_radius": 0.035,
@@ -103,7 +103,8 @@
       "weight": 0
     },
     "pinnacle": {
-      "weight": 0
+      "weight": 40,
+      "quality": 5
     }
   }
 }

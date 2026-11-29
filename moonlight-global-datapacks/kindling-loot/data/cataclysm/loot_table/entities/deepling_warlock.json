@@ -10,11 +10,8 @@
           "weight": 1,
           "functions": [
             {
-              "function": "apotheosis:reforge_item",
-              "rarities": [
-                "apotheosis:uncommon",
-                "apotheosis:rare"
-              ]
+              "function": "kindling:rank_loot",
+              "material": "iron"
             }
           ]
         }
