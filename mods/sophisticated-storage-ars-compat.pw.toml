@@ -1,0 +1,12 @@
+filename = 'arssophisticatedstoragecompat-0.3.0.jar'
+name = "Sophisticated Storage: Ars Compat"
+side = 'both'
+
+[download]
+hash = '1a5b5e262b577a0ffa015060bdfe610c0bc7ba01'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 8655579
+project-id = 1653878
