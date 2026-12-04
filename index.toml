@@ -3247,6 +3247,16 @@ hash = "0affe384324ae7364ece37d2bba0b6eac8cfa23bdbedc0c12104e70072a08e50"
 metafile = true
 
 [[files]]
+file = "mods/apothic-category-compat.pw.toml"
+hash = "6bb30d63bdaf8308023e0707e2548eaefd51ccd0c4c69a5e6dfecc6badbf901f"
+metafile = true
+
+[[files]]
+file = "mods/apothic-combat.pw.toml"
+hash = "7bc81a85936626488516da9e4b50c5b9e269ead6169d06d31d53a25ab13526d3"
+metafile = true
+
+[[files]]
 file = "mods/apothic-enchanting.pw.toml"
 hash = "624db36654da4da7bd469ed974d8066b01eccf16412f97aca9081465df747862"
 metafile = true
@@ -3264,6 +3274,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "4908ac2e4c8e0d262f709917e7679182f02eeadb9c85401224e57d74331dee0f"
+metafile = true
+
+[[files]]
+file = "mods/ars-creo.pw.toml"
+hash = "17380f3704818576b3f0794d6da0d1d7701c9fa1c7aec3ba59fd06e83472c5f4"
 metafile = true
 
 [[files]]
@@ -3352,6 +3367,11 @@ hash = "f82dcab5621e178428706b3631fdf413c61c83f4041f8307b11d14bff7199f7b"
 metafile = true
 
 [[files]]
+file = "mods/cataclysm-x-bettercombat-compat.pw.toml"
+hash = "f18f91ad99df01dd173b1968bdfbed5adfd3aba20d24809c57009e01115228a0"
+metafile = true
+
+[[files]]
 file = "mods/cerbons-api.pw.toml"
 hash = "0842fbc32ad2a93ddabb0aef20b53c5b7abcc075fb047b0a7a698c589edbbfb0"
 metafile = true
@@ -3419,6 +3439,11 @@ metafile = true
 [[files]]
 file = "mods/coroutil.pw.toml"
 hash = "0ec4d3a3050d86900c7197c7157eec42aaef67f3e0a6290ca2a7e854191f8890"
+metafile = true
+
+[[files]]
+file = "mods/create-wizardry.pw.toml"
+hash = "b371d882c07186894a688c56aa9a381814659b59d00ba9e6ee00896cbc6a03fc"
 metafile = true
 
 [[files]]
@@ -3637,6 +3662,11 @@ hash = "3aae1febb3ad4a5ad8226ea2e895be21f5eb4ebb4c1de016ec791d342bd9bd5a"
 metafile = true
 
 [[files]]
+file = "mods/irons-apothic.pw.toml"
+hash = "2c0f9ccbac486e6afb80a476aac9e9e8ad2cc2efb9dcb1bc0991558283a83d00"
+metafile = true
+
+[[files]]
 file = "mods/irons-jewelry.pw.toml"
 hash = "09cf11da6b5a7eb73070540c0549a6b45861932b804278f95173dd61cfe96360"
 metafile = true
@@ -3779,6 +3809,11 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "1a554c8a32c3034612aeb85b0cc53f5ab66b5673b77e6d52820ff43905255add"
+metafile = true
+
+[[files]]
+file = "mods/mowzies-cataclysm.pw.toml"
+hash = "d4d6fe1ed3aabf6d085a4e44a3e1687162656d8bfab15af6e4d373c70341e150"
 metafile = true
 
 [[files]]
@@ -3929,6 +3964,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "b8169eea51a06cb62e74ffec5ee1b50e3494b58a679ff2e15a477a3e0b39cbc7"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage-ars-compat.pw.toml"
+hash = "96cf3d714204cd1832b6d2b0f9270088607253742927b44c8cb12e0bd82fa49c"
 metafile = true
 
 [[files]]
