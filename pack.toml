@@ -1,12 +1,12 @@
 name = "Kindling"
 author = "Bralyn"
-version = "0.9.0"
+version = "0.9.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "19f4df3563bc08e5a2effb49c2bb8555c57441be1154b73eb1c18a03b7774c18"
+hash = "20441dc817339fb13b7be815ff847f6d550d4c61022bf8162a11c569651f68ab"
 
 [versions]
 minecraft = "1.21.1"

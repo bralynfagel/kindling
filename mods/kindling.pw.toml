@@ -3,6 +3,6 @@ filename = "kindling-0.1.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/bralynfagel/kindling/releases/download/mod-0.9.0/kindling-0.1.0.jar"
+url = "https://github.com/bralynfagel/kindling/releases/download/mod-0.9.1/kindling-0.1.0.jar"
 hash-format = "sha256"
-hash = "00c61f65a68aa0342516c88de3c5448a9ceca04d74509bb85995faf71c5e897f"
+hash = "b9ce65cb535bd1bd3f7bf068a7edd45157aff76009953cf9438bc7c7aff3e1e7"
