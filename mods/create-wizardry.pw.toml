@@ -1,0 +1,13 @@
+filename = 'create_wizardry-1.21.1-0.5.0.jar'
+name = 'Create: Wizardry'
+side = 'both'
+
+[download]
+hash = '3a1f3f10300506aa3886454f60acde0369b3496106fff24ac590675b1113931864c7892f39ac8fa0db4ca305b4f283b0d4b2f416f80c48dc5057b58665844f81'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/OeGdeWEj/versions/BRpxKyDt/create_wizardry-1.21.1-0.5.0.jar'
+
+[update.modrinth]
+mod-id = 'OeGdeWEj'
+version = 'BRpxKyDt'
