@@ -1,0 +1,13 @@
+filename = "mielon's-the-sift-2.0.6-mc1.21.1-neo.jar"
+name = "Mielon's The Sift 2.0"
+side = 'both'
+
+[download]
+hash = 'd5f3af3a36df6ffe8b24564bf445ee61159483da474b801790a88d7b503b3b32bfe0dbfebe170964975cddcda3542d6b110f00b89ace58d120fb249afa542152'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/j0IfTxBq/versions/9otZXvh5/mielon%27s-the-sift-2.0.6-mc1.21.1-neo.jar'
+
+[update.modrinth]
+mod-id = 'j0IfTxBq'
+version = '9otZXvh5'
