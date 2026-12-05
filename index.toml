@@ -3312,6 +3312,11 @@ hash = "1ff66d0e80f7b10263163f1d09151b5e24b165a2e5359b59a57b2e3f3617c2f4"
 metafile = true
 
 [[files]]
+file = "mods/backport-copper-age.pw.toml"
+hash = "48822737311d160830f49a9bff5028adfb6b9d53a318c8b38c4220d7add4536e"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "1e9410438ea8e1e29e00833c0cd316a71337ae0cf44a5441e4ec242caf7a0d74"
 metafile = true
@@ -3789,6 +3794,11 @@ metafile = true
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "822a5e2b2dc24721e289a8bc8f2c6251ab8032740d425fa640aebca719387918"
+metafile = true
+
+[[files]]
+file = "mods/mielons-the-sift.pw.toml"
+hash = "7df15e53ef4dc914cb6ed2653e626216aeebac4b6c16082cff56538eb873d490"
 metafile = true
 
 [[files]]
@@ -4743,6 +4753,558 @@ hash = "108012db265b38d595a932a407bc5a4fc90b90326d5abaaa0235e746bc8f0755"
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/cataclysm/loot_table/entities/the_leviathan.json"
 hash = "c6ec78f260b681dfbca248db6fd2ef3348984d80f851718d47d94c77fe0c98ac"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/armor/spell/ball_lightning.json"
+hash = "042b302545264596c3c594f80e7337dcb19ff0fd56c38678dcccae34ab1f5486"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/armor/spell/energy_burst.json"
+hash = "a296104874cc926a747bbd8d2c4eae9074cde24d91edfd24fb5651244d93eb95"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/armor/spell/evasive.json"
+hash = "823296a2f01def1a37812256d290f3249fee673b6f4d1cbbde2f9c594e84d6f8"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/armor/spell/flamedash.json"
+hash = "cbb58712f999b41fe8a74793e84aaa132ed975bbaa517c4d3b5c0217e9eb2f75"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/armor/spell/oakskinned.json"
+hash = "79f9d2828118cf821c5590b128eeaf839ed79a05ee05b3287689ea5b2763a531"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/armor/spell/shielding.json"
+hash = "1bee74d3897a5338f6c166b8f8196f8048dcdb6b0ebc87b164c67c3bf462f010"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/armor/spell/wither_skull.json"
+hash = "6ed67d9d8bc38e772e6f2c8ac82879941660fa0548daa44466da8e0b25a5a4e3"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_abyssal/attribute.json"
+hash = "5c0eb73c0b58ead0c20e16cd8ef908e770c70536ca042de8b593623559b99484"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_abyssal/chthonic.json"
+hash = "92bdd435458f729e6da0eceecee2c09869c4146f6b2d94203849f2129d5abcd7"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_abyssal/mana_cost.json"
+hash = "92c2773d19446075c9498ee558a3c597a71b6d3ad0c589e287a703f92fbf4d92"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_aero/attribute.json"
+hash = "6003c26a48cd17a085c0ac292df219d728fc3ffc6406ff1fbcafac60f7e651ea"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_aero/gale_caller.json"
+hash = "003c481bcb60b27f4f9190baa09bd835f37bae466a51a06b5b210d12d173963a"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_aero/mana_cost.json"
+hash = "9f5d678753f5c013e404aedc65285472eb01288dd74940c4ba10088b8dd5b445"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_blood/attribute.json"
+hash = "672e5caeaed15229c53a080456d1faaeaa08a4d8ce3b360553112193eb6c9683"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_blood/mana_cost.json"
+hash = "679ab1ab46b28c735545df30ed63705d418f9bcda451e77a12398107923b7d38"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_blood/necromancers.json"
+hash = "eb8f3d51b37d1923281c8cbff3b376b813830373d9b92428bcdc1e8d59f3821a"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_eldritch/attribute.json"
+hash = "e22bc5cdfe8c3215add61aead90680c4eb704a102a45e82abac93b78b9f6b75f"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_eldritch/hasturian.json"
+hash = "960029a202bc3ba84ae747f4b90a84493410d905b63e24514d8727ff9f500577"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_eldritch/mana_cost.json"
+hash = "1c9b145a34e0e88adb89824a5354baefd66a2adbdd2f3d788f7689a2e5bfc6a3"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_ender/attribute.json"
+hash = "5f7a8b3cfcf68f539bfa7f2e8a3d23b2460435a31a7a34dc842cc1f98b462a49"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_ender/mana_cost.json"
+hash = "44bd4388330fb4b92d764d3f065a4f01eb946b1e135593c98f1c726c52da139a"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_ender/void_seers.json"
+hash = "386bbe6ba5f06498ffdfe112ba5ad868d8df4c7b99cc3ee3f41d2fb2ebab6f49"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_evocation/attribute.json"
+hash = "d80dd0d24f7eaf737dd015c25a848ea4f12962bce03c3cf989ae2867d9c11fe8"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_evocation/conjurer.json"
+hash = "39737a750d417c7ebfe4ce721fbf9205483f790782f10408fd876aad7bbfbd60"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_evocation/mana_cost.json"
+hash = "e371cd1e719160877de6cfcfbe2e1e3eef870d9ca50251dd38b8cc7c869f6888"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_fire/attribute.json"
+hash = "d04c576d4bacde16402e1a45e85a0dd60733b10fe42786a74ea8457e67d2b28a"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_fire/mana_cost.json"
+hash = "ff03607c0a82c437aa8613afc47d3346bb38be873d5f4b9c89be071a688b055f"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_fire/pyromancers.json"
+hash = "efc538f9ef1a0923b794b5345bf8bfa4188080c90d832864901513a7cbc5668e"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_geo/attribute.json"
+hash = "f013d928353eda2be21240dfd2b4b377547247039cbfdb9ffd679f665d95d5f8"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_geo/geomancers.json"
+hash = "4453309898449265ec20773e96dd17ea895e070f8fb05d2a82310b16c9116076"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_geo/mana_cost.json"
+hash = "9b75ae3bd144b2ec75b2bc0f1703f8abbbf13596163b4e8091edcd9ccf35cc81"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_holy/attribute.json"
+hash = "cdb447dd86ffeac71fd33c2cc2867c80bcd453c69bf4d8b997bc0a62504ce222"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_holy/clerics.json"
+hash = "022f6e4cd3e6822c9f8ccfc3ced8a7525e8a8d7030ac85e1ad01129c74356c52"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_holy/mana_cost.json"
+hash = "ddbabd410ed961fbd432081cf5e805a0f170c21c2fbe5de031ea4e23a2da26b2"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_hydro/attribute.json"
+hash = "21664557b11e23401041ec4c3fd5b59be3ffd713414c313798ef63b1bc629dc0"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_hydro/hydromancer.json"
+hash = "0b9a5566406a545d7b4693721e04a0a4f7119eb39360854cd0285dd76cce9f61"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_hydro/mana_cost.json"
+hash = "a0579c8b00dff2c954956ab350af226ccbbefeaaf915fe015fe039b4f97d2a5c"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_ice/attribute.json"
+hash = "f142ca9b4dd0311bbb4b173801fb22715ed532b11f70a24727ebbfb55dd9f125"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_ice/cryomancers.json"
+hash = "63eef036bc4c6380e70a7d38dffc72e6b8ba7db316c3758469ca0f88b6d02be8"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_ice/mana_cost.json"
+hash = "6d12171af93b3171d53d5953a93a9edf57f0361eb0ee5928dea0b2b158c10c2d"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_lightning/attribute.json"
+hash = "299cec85792eb0e6d01a036fe83fda17e2048e59f74304768f90f1702fc1e153"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_lightning/electromancers.json"
+hash = "b917dffe8d9fd2deced8f925f2f4f028c5f501ac1f7479a880ff83d2da62869b"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_lightning/mana_cost.json"
+hash = "6913c248c46da4fec2b23cb3fe7401dae20447fd7b5a6b306a57a250d40ae8d9"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_nature/attribute.json"
+hash = "8a3be6ad82d52dcd5cce02a4246301a2ca32e1438ca3fab01ad015e2f895f007"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_nature/mana_cost.json"
+hash = "ffab93d7344687484064d43e09c99398bce8bd492e18683b8a73f9728dd60bf9"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_nature/terraformer.json"
+hash = "3995fae2335b6efca30065a1c779fa27425a8f2a1109b9678ccfa7519203b30a"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_necro/attribute.json"
+hash = "3afa13ed36eb5e085474aed44e074845e61bead591e582a9fd6db7839a52a247"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_necro/lich.json"
+hash = "1c61d6248eb3bbb9fa53658d596a81dc8a2826fb164ccb2e88be32bcfed9a197"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_necro/mana_cost.json"
+hash = "987609de00330cad89695498c60fa47543cfe22a4002174a0e8378e4f4cea63f"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_none/attribute.json"
+hash = "df1b71cb094dab5d325b2545b9cde5812a1c7971af64a831f96059964977fe89"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_none/mana_cost.json"
+hash = "57d66e04603612178d39d328ebc3664a1e98c351591be46703c6f04da2711276"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_none/spell_level.json"
+hash = "e3473af7acc69ff21d67000af049af56904cc2fcea32570b7bb661cf70f84262"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_radiance/attribute.json"
+hash = "1e859cb35b3daca5c03df35402255a46f2e9ad39b7439607aebdbd54b0c52294"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_radiance/mana_cost.json"
+hash = "2b9fe1307ae80864ddf9b9ea72cff64480f1028f65166eecfc2fad35159db8fa"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_radiance/mycelial.json"
+hash = "3596b867e7b9f5d6c74b74b6456af0d581ac74c35a5bb44c9a0291976a46447e"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_ritual/attribute.json"
+hash = "8228aa62989ac51602f8145d9668415c0d506409cc02cb8ef6f10d59694ac280"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_ritual/mana_cost.json"
+hash = "0a982768b0b854780f15d34a46a5ead21a12f72e5e3d9e7b3a1c35767b3ae664"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_ritual/ritualist.json"
+hash = "61a600c285acab9a86647a56c3434ae584e8981650583cb0fc338a6ada5c3dc3"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_shadow/attribute.json"
+hash = "caf22a4ee07a80557f598f2c4c2d08d7371bf5c170902d9e1354770effc3aad1"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_shadow/mana_cost.json"
+hash = "3d7a9532c3992a4ccd8ebe2b9c7543df4d71c6117d4ad8250a881898ea61a8e2"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_shadow/warlocks.json"
+hash = "41a40192060c230318869c26f5a35724dbd9338055c8222102b0817131551f2b"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_sound/attribute.json"
+hash = "b27da152eca386a3a6508b136d40cc478119438f8bab1a4c4d2e2fa14eaab205"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_sound/bardic.json"
+hash = "5c85ca65d8b9985947b532c79c3c49616c340fa7c821de0a49aca7c2e4ae4807"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_sound/mana_cost.json"
+hash = "fd8a8199e1605f757ffec6b6dfc085ae58c1f98b5048a73b4c60db6f9b7d2b0e"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_spellblade/attribute.json"
+hash = "38507cbfe3514c122d28240b93874aa37ed7ac37c3f18019a9b3c497e211a4e8"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_spellblade/blade_dancer.json"
+hash = "a238ab7f3a1a0b7920eac48bd6b3e7cc739819a779f47b2b3a073256129499fe"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_spellblade/mana_cost.json"
+hash = "09cdd857cfb73aa343a6bb7ffec03bb12e8f36785021e5110884ce327baba7af"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_spirit/attribute.json"
+hash = "386b3347762ed69280da2de764dcd25a59292ac744c645eb85dc45e400fc57ad"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_spirit/harmonic.json"
+hash = "ccdd97c17996a82554c9acef460db2e83feb4735a1475bfa662f937f8cd92855"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_spirit/mana_cost.json"
+hash = "26fc5571307f07308dda171f129a9e62c8713615c59460a2324cd7d26f0b95e7"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_symmetry/attribute.json"
+hash = "c8ce8b48e4695ea10d934e1eef1d504baa04e930f1e2a6a795bd32397a720ee1"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_symmetry/equilibrium.json"
+hash = "59528d450c8c9d9c7e50118591c756e02199f6740863c13c32545eb4acd0f13c"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_symmetry/mana_cost.json"
+hash = "1217b4bc0b83ddcf566feff4a3ee87868935eb8f0840598a60a3d867b56bb719"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_technomancy/attribute.json"
+hash = "5af9b630f397a2fa6b391dacc88d633110108e7db5868aece1854e7c12fd4bd9"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_technomancy/mana_cost.json"
+hash = "ac84322cc28465119766db4fddd7b878e69b2978b220c3dd2a1e1d0913372a70"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_technomancy/technocrat.json"
+hash = "ad729b03cf291700fd8f63606ab8ebce21c730e3edd0e1342fbf553a2b03e41b"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_wind/aeromancer.json"
+hash = "3cb535d94e0015442a3ae85b3d81e7e830f2ae3a52d83525615fc28f12a79983"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_wind/attribute.json"
+hash = "0ab3d2c46d8099b595c6d6694f8920c7a05a8fb9134c29aeb50746ba5346a05e"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/elemental/school_wind/mana_cost.json"
+hash = "30f0e6bf90cdbcee2a4a29ea0b710c63f3cc94f40c9f6243bd4649cdb01a1ba5"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/festive.json"
+hash = "229649327f16b610acc049eed2e415b0a9473f6fe1a1d6e0720c794e04b84a42"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/imbued/hurt.json"
+hash = "1ba7c3e39164ae9f43667055003100f54158deadca6b78d37767c882fed6bf4d"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/imbued/melee_hit.json"
+hash = "ed521279fe13db289beaad362815ee9ccf230c59a47c06e14149389a394c6bf9"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/imbued/projectile_hit.json"
+hash = "9a6d17eb220f2efc8ec6ac7262c1b3309421ce4e1da2ed7e2cc76f966d5b2584"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/imbued/shield_block.json"
+hash = "cee8cccf5d579d54d9d0b6a86b66d82d4ab0c70f09c2113b5dbfb6b30a14dcea"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/imbued/spell_damage.json"
+hash = "a551f294d143648d1759aa3c8bea8dfe13b05618204275179006db0b5c8de101"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/attribute/brutish.json"
+hash = "21f8e1397e4d3bb69a79cece104ca3c0b6f61b3d89535303118aeb129f6cecb9"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/attribute/capacity.json"
+hash = "27dc0cb38beb76c0207af8899f19e157f7e56b0366a81f327dbb100f7189b550"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/attribute/intricate.json"
+hash = "72aecb48cd82bd21b935ac6a343be58c93e1ff4c5ec552f48c94bddeb7ffab35"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/attribute/restorative.json"
+hash = "aebcfbde76516c5b6f26d07c4b36ffc4b05cee2718c939815e0f79e79edbfc1b"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/attribute/vampiric.json"
+hash = "06b0d70c3c855904e8cc7730230e9691ef72a872b9a8c79be23451c6b1ba856d"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/attribute/vigorous.json"
+hash = "2e55593179b9f1e325082cf50e9c917ea596219af8f60d86b687a47ed2db1f4c"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/attribute/volatile.json"
+hash = "e2002ed4cd020ffb7805b6d278f6f94824ff1e70db105008ac28b71c50e10a0a"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/mob_effect/elusive.json"
+hash = "b43e16f56f3ba98de1aef2cab63585d687e9d120cfa591a0dcc3e423e5a8a391"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/mob_effect/fortifying.json"
+hash = "c7c1228ce543cf23d519703355065470cbc507f56a9a7be802b8ff5d5fba39bc"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/mob_effect/inspiring.json"
+hash = "5f3ff45a5a2c1e96882df802555d5a2931ea9ce0e79a8c961c914e563787aaf7"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/mob_effect/invigorating.json"
+hash = "c36eb68b24948d327f98cbd7ae43c25a8e1de28006c73dd6e8ba586aa32b50af"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/mob_effect/obliviating.json"
+hash = "24ab9cdcadce0cfd4545bb6c078de2e560fbd90d7de04e469521dbf60c43a098"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/mob_effect/protective.json"
+hash = "49d3799dfd9bcd79aa08b031868be6fc4e41c8f4ed405d607d6be6c30d4a1ddb"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/mob_effect/smothering.json"
+hash = "d9376e553fe9d445671f20d59b094e3d86ad523a39996d01289427e92d8051c9"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/mob_effect/sophisticated.json"
+hash = "6ff2eb9fd5a12955b03eff7e72bd94e895442916ae7eb0e294c732c15c424c74"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/spell/blessed.json"
+hash = "9bc46834fdb4f663c91a4dd3834feb8fd6fd668b87402869944b1e90c94fa8c9"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/spell/echoing.json"
+hash = "ea8ed570feac7ef4e18296634558e42b3870bc2ce46c614402fe78fb94396197"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/spell/oakskinned.json"
+hash = "9de78dec25bf31907efa36b5f64c4230958cdf1f389e7a61e5a9f353daaaea6d"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/spell/rejuvenating.json"
+hash = "17bd39dc0fc4a929e9bf35414409af56a39634a50f705877357aa33b50e5bec3"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/magic_weapons/spell/thunderous.json"
+hash = "75cea385def9c239fd72252c4e1a340ff4b43a1d062e88777a9ec1f2a05975f3"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/abyssal_echo.json"
+hash = "3e4c2f5df1e54e99ab24032e54356441708071429bb552ae486e05cff8bbe944"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/blood_slash.json"
+hash = "8e604fc3d9d10dd72458b89010bc72bba9f1938ae92d4202e168dee58feb3987"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/divine_smite.json"
+hash = "4af0cd598076595abe2ff623d7ea9ed1b7ed543a50a41710da4ca2a909b28c14"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/flaming_strike.json"
+hash = "518984626ecdb3792ec03f2b325d3d952455e3361af7dc4192fcdbde6b37afdb"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/frostbite.json"
+hash = "eba53b2706b5aecccc87b2b6b53197114db0927a00f0f42c4c4bbb9db8482178"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/hallow_slash.json"
+hash = "abc64985cb9eaf8e33506cd447650d171eed17db6f6bc094ec620f0b7cd7a530"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/infection_slash.json"
+hash = "3f4eac40eeb84a38db80111d1d6589e734fdcd7a783b6a8f113dcad0d4799c32"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/infernal_strike.json"
+hash = "76b712a645d59b486e33ac77962e89490b96f742761f47c2742871ba1e2a450d"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/nephrite_slash.json"
+hash = "8a2029c7aba516f34c1cbfa6e8876e43fab99bf96961a3a6b9a28877e9e56e91"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/nights_edge_strike.json"
+hash = "bf1e5a01bb118ac9aafcb11175891f87391bd77881bf17d83ea8a094465c05e2"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/sanguinite_evisceration.json"
+hash = "b8088a32570979ae2cd1549fecd21d5c41de0a4ff71dad710b845104d9d1762a"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/static_cleave.json"
+hash = "4711d4d745d8ab362566d6b49a59aede5047381cd0ee2b2e413491531ca93612"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/stomp.json"
+hash = "e1b27b81ac2751a2ecb44f3d4097ed4846a5646580d5a93272319b5afbdbc409"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/vein_ripper.json"
+hash = "6525b20eff7ca9df85d66e1459d840890e1d9ab3ca243c4a753257fe613c2858"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/melee/spell/vile_slash.json"
+hash = "56a71cf085508cb01ab824f74a8c2b14d47830efd3fa1ab4d2b283f404a1f420"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/ranged/spell/clamor_note.json"
+hash = "33fea35c06e00171a0c69190aafdb717dda23ba74423546906f1b8d890896a08"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/ranged/spell/fire_arrow.json"
+hash = "8d13178cf3b16a1cc99be24de9cee660f8f4353fc0da81f7ceff1245a3f33b20"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/ranged/spell/ice_arrow.json"
+hash = "8590d3110c1c34349ca2ed0b413c803eeee076f449c4655cac877ebda024910d"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/ranged/spell/magic_arrow.json"
+hash = "b0c6e33f1e5feabcbe9d54526c8fa0dc08309b1ecfebc3a30366e14d6659b95b"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/ranged/spell/poison_arrow.json"
+hash = "5242ab38f72b4c1fd33c2153e9a5a9e4c14d6cbfd9478fab23a7ccbc74c2bc39"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/ranged/spell/splitting_shuriken.json"
+hash = "8c8cffd04ff1c971e9172790b777ff774888d8334cbf6b479839c1e3b2792e31"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/ranged/spell/sunbeam.json"
+hash = "abd00ec23946ea0ac7b472ba49dfadbe847a10447158b40b20dbc82a73549629"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/ranged/spell/volley.json"
+hash = "18baa002ab7d60d76fad58cd829d2c458b793e2b7784be06b99e79a63fe97a2c"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/ranged/spell/water_trident.json"
+hash = "147fc6e5df4ff9665a3d2a8d7395f12f62ad031c78e9b6535761c3dae5b6b3cc"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/ranged/spell/wind_blade.json"
+hash = "28b048b9aaa877eb40ddd2bcdc4b80a32fc4f77db1e220e2d57841f720c086c0"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/shield/spell/airbending.json"
+hash = "7e0b71df810bc60743a16fa87300ff37dc9beec1b16355450d13d05bed595429"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/shield/spell/airblast.json"
+hash = "a3afde03153519e3db12303c44b796fad5c5667042057954ec988df88989626a"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/shield/spell/drapes_of_reflection.json"
+hash = "bc85d00670ebfc6457fb6fb264a904acf10218815bfea03c2ff7f33bf68710be"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/shield/spell/fortifying.json"
+hash = "7de377b03d9cdc8d32bbe7d40a00ddbc73ea1909fcc7966088e1052b818853f9"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/shield/spell/projecting.json"
+hash = "641a138351aeae8fb93e1fca60107fe2e7eab0e1f0b10be4a72a3400b7710a6a"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/affixes/shield/spell/tundra_terrain.json"
+hash = "d023d06758e712baf3740ee52de39af39b35673780846a741935094eb89c105a"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/rarity_override/irons_apothic/spellbook.json"
+hash = "4f52e29c6a39d894cf080f71a42d8f18f81c70796d7c8091fd473d2060190eab"
+
+[[files]]
+file = "moonlight-global-datapacks/kindling-loot/data/irons_apothic/rarity_override/irons_apothic/staff.json"
+hash = "5a67630b7344a696af6e41837aa60dda35bab2eb93d832b2065b1f923065c438"
 
 [[files]]
 file = "moonlight-global-datapacks/kindling-loot/data/irons_spellbooks/loot_table/chests/citadel/rampart_chest.json"
